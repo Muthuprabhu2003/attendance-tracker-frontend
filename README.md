@@ -3,7 +3,7 @@
 A modern, responsive web-based **Attendance Tracker** system built with **ReactJS**. This app supports both **Employee** and **Admin** roles. It helps manage daily employee attendance with features like **check-in/out**, **break**, **lunch**, **absence marking**, and **CSV export** for reporting.
 
 ---
-## 🔐 Demo Link [https://app.netlify.com/projects/attendencetrackerfrontend/]
+## 🔐 Demo Link [(https://attendencetrackerfrontend.netlify.app/)]
 
 ## 🚀 Features
 
@@ -69,3 +69,4 @@ Just enter your name and click Login
    http://localhost:3000
 
    
+
